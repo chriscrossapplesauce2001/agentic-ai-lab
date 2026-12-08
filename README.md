@@ -23,8 +23,7 @@ The plan for the semester:
 | **Lab 01** Foundations | What counts as an agent, and a first model call |
 | **Lab 02** Agent Loop | The reason, act, observe cycle |
 | **Lab 03** Tools and MCP | Giving the agent tools, and the protocol behind them |
-| **Lab 04** Prompting | Getting the behaviour you asked for |
-| **Lab 05** Reasoning Models | Models that think before they answer |
+| **Lab 04** Prompting and Reasoning | Getting the behaviour you asked for, and models that think before they answer |
 | **Lab 06** Orchestration | Several steps working as one pipeline |
 | **Lab 07** Frameworks | What the frameworks do for you |
 | **Lab 08** Memory | Carrying context across turns |

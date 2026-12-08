@@ -1,0 +1,26 @@
+[
+ {
+  "id": "library",
+  "kind": "multi-step",
+  "question": "A library has 3 shelves with 12 books each. 9 books are on loan. How many books are on the shelves? Give a single number.",
+  "expected": "27"
+ },
+ {
+  "id": "chain",
+  "kind": "multi-step",
+  "question": "Four subtasks have dependencies: A depends on C; B depends on A and on D; C depends on nothing; D depends on C. Counting the tasks themselves, how many tasks lie on the longest dependency chain? Give a single number.",
+  "expected": "3"
+ },
+ {
+  "id": "percent",
+  "kind": "lookup",
+  "question": "Extract the percentage from this sentence: 'Consumer prices rose by 2.3 percent in March compared with the same month of the previous year.' Give the number only.",
+  "expected": "2.3"
+ },
+ {
+  "id": "upper",
+  "kind": "formatting",
+  "question": "Convert this text to uppercase: 'agentic ai'. Give the converted text only.",
+  "expected": "AGENTIC AI"
+ }
+]
