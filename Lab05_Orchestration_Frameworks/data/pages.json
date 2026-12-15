@@ -1,0 +1,31 @@
+{
+  "annual-report": {
+    "title": "Northport library: annual report",
+    "text": "Annual report of Northport library for last year, published by the library. Lending figures (loans) by type of media. E-books: 41,200 loans. Printed books: 58,900 loans. Other media: 12,300 loans in total. Registered members: 9,840. Printed books remain the most borrowed type of media, although e-book lending grew for the third year in a row."
+  },
+  "lending-blog": {
+    "title": "Blog 'Harbour Reader': the e-book has won",
+    "text": "A post on a private blog. E-books have overtaken printed books at Northport library! In the first week of December, members borrowed 1,150 e-books and only 980 printed books. Everybody I know reads on a screen now. Audiobooks are booming too, and nobody seems to borrow DVDs any more. The library surely has figures for that somewhere."
+  },
+  "lending-statistics": {
+    "title": "Northport library: lending statistics",
+    "text": "",
+    "moved": true
+  },
+  "annual-report-archive": {
+    "title": "City archive: archived copy of the Northport library annual report",
+    "text": "Archived copy of the annual report of Northport library for last year, kept by the city archive. E-books: 41,200 loans. Printed books: 58,900 loans. Other media: 12,300 loans in total."
+  },
+  "events": {
+    "title": "Northport library: events",
+    "text": "Events this month. Film evening on Friday with DVDs from our collection. The audiobook club meets every second Tuesday and listens to new audiobooks. Reading hour for children on Saturday. All events are free for members."
+  },
+  "media-guide": {
+    "title": "Northport library: what you can borrow",
+    "text": "You can borrow printed books and e-books for four weeks. Audiobooks, on CD or as a download, for two weeks. DVDs for one week. Board games for two weeks. This guide lists loan periods only, not lending figures."
+  },
+  "opening-hours": {
+    "title": "Northport library: opening hours",
+    "text": "Monday to Friday 9 to 18, Saturday 10 to 14. Closed on Sunday. E-books and audiobooks can be downloaded at any time."
+  }
+}
